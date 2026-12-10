@@ -1,4 +1,4 @@
-# Global dialogue in legal scholarship, seen from Indonesia: method and data for review
+# One-way dialogue in the globalization of law, seen from Indonesia: method and data for review
 
 Prepared 15 November 2026 for an independent check of the data and methods behind the dashboard's interpretations. The dashboard itself: https://claude.ai/artifact/WQXUK9ZNBrL2caD8aKte8d
 
