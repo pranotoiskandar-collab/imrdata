@@ -1,0 +1,957 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Indonesian Constitutional Court decisions: a census · IJICL Data</title>
+<meta name="description" content="Every decision of the Indonesian Constitutional Court (Mahkamah Konstitusi), 2003–2026: how many, of what kind, how they ended, under which Chief Justice, and which statutes were challenged most.">
+<link rel="canonical" href="https://data.ijicl.org/mk/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+html,body{margin:0;background:#F4F1EA}
+body{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.6;color:#141312;padding:8px 0 24px}
+a{color:#A63D1A;text-underline-offset:3px}
+.ijwrap{--color-fg:#0e0d0c;--color-fg-muted:#3d3935;--color-bg:#F4F1EA;--color-panel:#ECE7DC;--color-border-line:#D6D0C4;--axis:#8C8579;--grid:#E3DED3;--pop:#FBF9F4;--sans:"Bricolage Grotesque",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace;background:var(--color-bg);color:var(--color-fg)}
+.ij{max-width:1040px;margin:0 auto;padding:24px 36px 48px;display:flex;flex-direction:column;gap:40px;font-family:var(--sans)}
+@media(max-width:600px){.ij{padding:16px 16px 40px}}
+.ij h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0;text-wrap:balance}
+.ij h2{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+.ij p{margin:0;max-width:68ch;line-height:1.5;font-family:var(--serif)}
+.ij .lede{color:var(--color-fg-muted);font-size:1.1rem}
+.ij .muted{color:var(--color-fg-muted);font-size:.85rem;font-family:var(--sans)}
+.ij header,.ij section{display:flex;flex-direction:column;gap:12px;min-width:0}
+.ij .kicker{font:600 .8rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A63D1A}
+.ij .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.ij .tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:2px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.ij .tile .big{font-family:var(--serif);font-size:2rem;font-variant-numeric:tabular-nums;line-height:1.1}
+.ij .tile .lab{font-size:.85rem;color:var(--color-fg-muted);line-height:1.3}
+.ij .btns{display:flex;flex-wrap:wrap;gap:8px}
+.ij .btns button{font:600 14px/1.2 var(--sans);padding:7px 12px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:999px;cursor:pointer}
+.ij .btns button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ij .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--color-fg-muted)}
+.ij .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--sw)}
+.ij .chart{position:relative;width:100%}
+.ij .chart svg{display:block;width:100%;height:auto;overflow:visible}
+.ij .chart text{fill:var(--color-fg-muted);font-size:12px;font-family:var(--sans)}
+.ij .chart .lbl{fill:var(--color-fg);font-size:13px}
+.ij .chart .grid line{stroke:var(--grid)}
+.ij .chart .hit{fill:transparent}
+.ij .tip{position:absolute;pointer-events:none;background:var(--pop);border:1px solid var(--color-border-line);box-shadow:0 4px 16px rgba(0,0,0,.12);border-radius:2px;padding:8px 12px;font-size:.85rem;line-height:1.45;max-width:260px;z-index:5;display:none}
+.ij .tablewrap{overflow-x:auto}
+.ij table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+.ij th,.ij td{padding:7px 8px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.ij th:first-child,.ij td:first-child{text-align:left;white-space:normal}
+.ij th{color:var(--color-fg-muted);font-weight:600}
+.ij td.num{font-family:var(--mono);font-size:.85rem}
+.ij .plain{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:2px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.ij .plain ul{margin:0;padding-left:1.2em;font-family:var(--serif);line-height:1.5}
+.ij .bar{height:10px;background:#A63D1A;border-radius:1px;display:inline-block;vertical-align:middle}
+.ij footer{border-top:1px solid var(--color-border-line);padding-top:16px}
+</style></head><body>
+<div class="ijwrap"><p style="margin:0;padding:10px 16px;font:14px/1.4 Georgia,serif"><a href="/" style="color:#A63D1A">&larr; IJICL Data</a></p>
+<div class="ij" id="app">
+<header>
+  <span class="kicker">Census · Mahkamah Konstitusi</span>
+  <h1>Every decision of Indonesia's Constitutional Court, counted</h1>
+  <p class="lede" id="lede"></p>
+</header>
+<div class="tiles" id="tiles"></div>
+
+<section id="s-year">
+  <h2>Decisions per year</h2>
+  <p>Election years bring waves of election disputes. Judicial review of statutes (PUU) grows steadily and has surged since 2023. The last year is partial: the list runs to __LAST__.</p>
+  <div class="btns" id="year-btns"></div>
+  <div class="legend" id="year-legend"></div>
+  <div class="chart" id="year-chart"></div>
+</section>
+
+<section id="s-out">
+  <h2>How cases end</h2>
+  <p>Share of decisions by outcome, for each kind of case. Most cases do not succeed: many are declared not admissible (the applicant lacks standing or the petition is unclear) or are withdrawn.</p>
+  <div class="legend" id="out-legend"></div>
+  <div class="chart" id="out-chart"></div>
+</section>
+
+<section id="s-grant">
+  <h2>How often judicial review succeeds</h2>
+  <p>For PUU cases decided on the merits or on admissibility, the share in which the Court granted the petition in whole or in part, by year. Withdrawn, lapsed and interim rulings are left out.</p>
+  <div class="chart" id="grant-chart"></div>
+</section>
+
+<section id="s-cj">
+  <h2>Under each Chief Justice</h2>
+  <p>Decisions are assigned to the Chief Justice in office on the day the decision was read.</p>
+  <div class="tablewrap"><table id="cj-table"></table></div>
+</section>
+
+<section id="s-laws">
+  <h2>Statutes challenged most often</h2>
+  <p id="laws-note"></p>
+  <div class="chart" id="laws-chart"></div>
+</section>
+
+<section id="s-drive">
+  <h2>The full decision set we hold</h2>
+  <p id="drive-lede"></p>
+  <div class="tiles" id="drive-tiles"></div>
+  <div class="tablewrap"><table id="drive-table"></table></div>
+  </section>
+
+<section>
+  <h2>How this was made</h2>
+  <div class="plain"><ul id="method"></ul></div>
+</section>
+<footer><p class="muted">IJICL Data · The Indonesian Journal of International and Comparative Law. Figures are counts of decisions listed on mkri.id; they are descriptive and carry no weighting.</p></footer>
+</div></div>
+<script>
+const D={
+ "collected": "2026-11-17",
+ "total": 5207,
+ "first": "2003-11-14",
+ "last": "2026-11-12",
+ "types": {
+  "PUU": {
+   "label": "Judicial review of statutes (PUU)",
+   "n": 2608
+  },
+  "PHPKADA": {
+   "label": "Regional election disputes (Pilkada)",
+   "n": 1570
+  },
+  "PHPU": {
+   "label": "General election disputes (PHPU)",
+   "n": 998
+  },
+  "SKLN": {
+   "label": "Disputes between state institutions (SKLN)",
+   "n": 31
+  }
+ },
+ "years": [
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "by_year": {
+  "PUU": [
+   4,
+   35,
+   28,
+   29,
+   26,
+   35,
+   52,
+   62,
+   94,
+   97,
+   110,
+   131,
+   157,
+   96,
+   131,
+   114,
+   92,
+   89,
+   99,
+   125,
+   137,
+   161,
+   264,
+   440
+  ],
+  "PHPKADA": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   18,
+   14,
+   236,
+   141,
+   124,
+   219,
+   27,
+   0,
+   160,
+   66,
+   76,
+   0,
+   0,
+   152,
+   4,
+   0,
+   0,
+   333,
+   0
+  ],
+  "PHPU": [
+   0,
+   22,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   330,
+   0,
+   0,
+   0,
+   0,
+   321,
+   0,
+   0,
+   0,
+   0,
+   324,
+   0,
+   1
+  ],
+  "SKLN": [
+   0,
+   2,
+   0,
+   3,
+   2,
+   4,
+   1,
+   0,
+   3,
+   7,
+   2,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   3,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ "outcomes": [
+  "Granted in whole or part",
+  "Rejected",
+  "Not admissible",
+  "Withdrawn",
+  "Lapsed",
+  "No jurisdiction",
+  "Interim ruling",
+  "Not recorded"
+ ],
+ "by_out": {
+  "PUU": {
+   "Granted in whole or part": 392,
+   "Rejected": 915,
+   "Not admissible": 872,
+   "Withdrawn": 324,
+   "Lapsed": 53,
+   "No jurisdiction": 17,
+   "Interim ruling": 6,
+   "Not recorded": 29
+  },
+  "PHPKADA": {
+   "Granted in whole or part": 65,
+   "Rejected": 196,
+   "Not admissible": 643,
+   "Withdrawn": 47,
+   "Lapsed": 16,
+   "No jurisdiction": 13,
+   "Interim ruling": 31,
+   "Not recorded": 559
+  },
+  "PHPU": {
+   "Granted in whole or part": 60,
+   "Rejected": 187,
+   "Not admissible": 261,
+   "Withdrawn": 27,
+   "Lapsed": 54,
+   "No jurisdiction": 14,
+   "Interim ruling": 74,
+   "Not recorded": 321
+  },
+  "SKLN": {
+   "Granted in whole or part": 1,
+   "Rejected": 3,
+   "Not admissible": 12,
+   "Withdrawn": 8,
+   "Lapsed": 0,
+   "No jurisdiction": 1,
+   "Interim ruling": 2,
+   "Not recorded": 4
+  }
+ },
+ "puu_year_out": {
+  "Granted in whole or part": [
+   0,
+   10,
+   6,
+   6,
+   4,
+   9,
+   15,
+   19,
+   21,
+   30,
+   22,
+   29,
+   25,
+   19,
+   22,
+   15,
+   4,
+   3,
+   14,
+   15,
+   13,
+   18,
+   33,
+   40
+  ],
+  "Rejected": [
+   0,
+   6,
+   12,
+   7,
+   12,
+   12,
+   17,
+   21,
+   30,
+   32,
+   51,
+   42,
+   51,
+   34,
+   48,
+   45,
+   50,
+   29,
+   44,
+   53,
+   55,
+   77,
+   87,
+   100
+  ],
+  "Not admissible": [
+   1,
+   3,
+   4,
+   10,
+   6,
+   7,
+   12,
+   15,
+   32,
+   27,
+   22,
+   36,
+   60,
+   30,
+   44,
+   44,
+   28,
+   43,
+   29,
+   37,
+   42,
+   31,
+   96,
+   213
+  ],
+  "Withdrawn": [
+   1,
+   2,
+   0,
+   2,
+   4,
+   6,
+   7,
+   5,
+   9,
+   5,
+   12,
+   17,
+   15,
+   9,
+   12,
+   7,
+   8,
+   14,
+   11,
+   18,
+   25,
+   22,
+   42,
+   71
+  ],
+  "Lapsed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2,
+   1,
+   6,
+   4,
+   3,
+   4,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   8,
+   5,
+   15
+  ],
+  "No jurisdiction": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   2,
+   0,
+   1
+  ],
+  "Interim ruling": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   3,
+   1,
+   0
+  ],
+  "Not recorded": [
+   0,
+   14,
+   6,
+   4,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ "cj": [
+  {
+   "name": "Jimly Asshiddiqie",
+   "start": "2003-08-19",
+   "end": "2008-08-19",
+   "total": 183,
+   "types": {
+    "PUU": 150,
+    "PHPKADA": 0,
+    "PHPU": 22,
+    "SKLN": 11
+   },
+   "puu": 150,
+   "puu_granted": 33,
+   "puu_decided": 110
+  },
+  {
+   "name": "Mahfud MD",
+   "start": "2008-08-19",
+   "end": "2013-04-03",
+   "total": 947,
+   "types": {
+    "PUU": 365,
+    "PHPKADA": 571,
+    "PHPU": 0,
+    "SKLN": 11
+   },
+   "puu": 365,
+   "puu_granted": 98,
+   "puu_decided": 319
+  },
+  {
+   "name": "Akil Mochtar",
+   "start": "2013-04-03",
+   "end": "2013-11-01",
+   "total": 183,
+   "types": {
+    "PUU": 51,
+    "PHPKADA": 130,
+    "PHPU": 0,
+    "SKLN": 2
+   },
+   "puu": 51,
+   "puu_granted": 11,
+   "puu_decided": 47
+  },
+  {
+   "name": "Hamdan Zoelva",
+   "start": "2013-11-01",
+   "end": "2015-01-12",
+   "total": 546,
+   "types": {
+    "PUU": 137,
+    "PHPKADA": 78,
+    "PHPU": 330,
+    "SKLN": 1
+   },
+   "puu": 137,
+   "puu_granted": 29,
+   "puu_decided": 112
+  },
+  {
+   "name": "Arief Hidayat",
+   "start": "2015-01-12",
+   "end": "2018-04-02",
+   "total": 650,
+   "types": {
+    "PUU": 423,
+    "PHPKADA": 226,
+    "PHPU": 0,
+    "SKLN": 1
+   },
+   "puu": 423,
+   "puu_granted": 70,
+   "puu_decided": 369
+  },
+  {
+   "name": "Anwar Usman",
+   "start": "2018-04-02",
+   "end": "2023-11-09",
+   "total": 1155,
+   "types": {
+    "PUU": 598,
+    "PHPKADA": 232,
+    "PHPU": 321,
+    "SKLN": 4
+   },
+   "puu": 598,
+   "puu_granted": 58,
+   "puu_decided": 510
+  },
+  {
+   "name": "Suhartoyo",
+   "start": "2023-11-09",
+   "end": null,
+   "total": 1543,
+   "types": {
+    "PUU": 884,
+    "PHPKADA": 333,
+    "PHPU": 325,
+    "SKLN": 1
+   },
+   "puu": 884,
+   "puu_granted": 93,
+   "puu_decided": 712
+  }
+ ],
+ "laws": [
+  {
+   "law": "UU 7/2017",
+   "title": "Pemilihan Umum",
+   "n": 186
+  },
+  {
+   "law": "UU 8/1981",
+   "title": "Hukum Acara Pidana",
+   "n": 82
+  },
+  {
+   "law": "UU 10/2016",
+   "title": "Perubahan Kedua Atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerint",
+   "n": 77
+  },
+  {
+   "law": "UU 18/2003",
+   "title": "Advokat",
+   "n": 48
+  },
+  {
+   "law": "UU 1/2023",
+   "title": "Kitab Undang-Undang Hukum Pidana",
+   "n": 46
+  },
+  {
+   "law": "UU 13/2003",
+   "title": "Ketenagakerjaan",
+   "n": 44
+  },
+  {
+   "law": "UU 17/2014",
+   "title": "Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewa",
+   "n": 40
+  },
+  {
+   "law": "UU 32/2004",
+   "title": "Pemerintahan Daerah",
+   "n": 40
+  },
+  {
+   "law": "UU 37/2004",
+   "title": "Kepailitan dan Penundaan Kewajiban Pembayaran Utang",
+   "n": 35
+  },
+  {
+   "law": "UU 8/2015",
+   "title": "Perubahan Atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pen",
+   "n": 34
+  },
+  {
+   "law": "UU 2/2002",
+   "title": "Kepolisian Negara Republik Indonesia",
+   "n": 33
+  },
+  {
+   "law": "UU 31/1999",
+   "title": "Pemberantasan Tindak Pidana Korupsi jo. Undang-Undang Nomor 20 Tahun 2001 tentang Perubaha",
+   "n": 31
+  },
+  {
+   "law": "UU 42/2008",
+   "title": "Pemilihan Umum Presiden dan Wakil Presiden",
+   "n": 31
+  },
+  {
+   "law": "UU 22/2009",
+   "title": "Lalu Lintas dan Angkutan Jalan",
+   "n": 30
+  },
+  {
+   "law": "UU 20/2003",
+   "title": "Sistem Pendidikan Nasional",
+   "n": 30
+  }
+ ],
+ "laws_distinct": 368,
+ "puu_with_law": 2451,
+ "review": {
+  "Substantive review (materiil)": 1160,
+  "Formal review (formil)": 78,
+  "Not stated": 1370
+ },
+ "pdf_unique": 5174,
+ "pdf_shared_rows": 61,
+ "drive": {
+  "checked": "2026-12-12",
+  "files": 5909,
+  "pdf": 5906,
+  "junk": 3,
+  "junk_note": "macOS metadata files (names starting with ._), not decisions",
+  "ext": {
+   "pdf": 5906
+  },
+  "gb": 5.38,
+  "same_name_pairs": 46,
+  "extra": 702,
+  "extra_english": 179,
+  "extra_interim": 13,
+  "extra_newer": 12,
+  "extra_other": 498,
+  "per_type": {
+   "PUU": {
+    "listed": 2608,
+    "have": 2604
+   },
+   "PHPKADA": {
+    "listed": 1570,
+    "have": 1565
+   },
+   "PHPU": {
+    "listed": 998,
+    "have": 998
+   },
+   "SKLN": {
+    "listed": 31,
+    "have": 31
+   }
+  },
+  "per_year": {
+   "2003": [
+    4,
+    1
+   ],
+   "2004": [
+    59,
+    58
+   ],
+   "2005": [
+    28,
+    28
+   ],
+   "2006": [
+    32,
+    32
+   ],
+   "2007": [
+    28,
+    28
+   ],
+   "2008": [
+    57,
+    57
+   ],
+   "2009": [
+    67,
+    67
+   ],
+   "2010": [
+    298,
+    295
+   ],
+   "2011": [
+    238,
+    238
+   ],
+   "2012": [
+    228,
+    228
+   ],
+   "2013": [
+    331,
+    330
+   ],
+   "2014": [
+    489,
+    489
+   ],
+   "2015": [
+    158,
+    158
+   ],
+   "2016": [
+    256,
+    255
+   ],
+   "2017": [
+    197,
+    197
+   ],
+   "2018": [
+    190,
+    190
+   ],
+   "2019": [
+    414,
+    414
+   ],
+   "2020": [
+    89,
+    89
+   ],
+   "2021": [
+    254,
+    254
+   ],
+   "2022": [
+    129,
+    129
+   ],
+   "2023": [
+    137,
+    137
+   ],
+   "2024": [
+    485,
+    485
+   ],
+   "2025": [
+    598,
+    598
+   ],
+   "2026": [
+    441,
+    441
+   ]
+  },
+  "matched": 5198,
+  "missing": 9
+ }
+};
+const TYPECOL={PUU:"#A63D1A",PHPKADA:"#3E3A36",PHPU:"#B5AE9F",SKLN:"#5E7A4A"};
+const OUTCOL={"Granted in whole or part":"#A63D1A","Rejected":"#3E3A36","Not admissible":"#8C8579","Withdrawn":"#C9B79C","Lapsed":"#E0D6C4","No jurisdiction":"#57534E","Interim ruling":"#5E7A4A","Not recorded":"#E3DED3"};
+const fmt=n=>n.toLocaleString("en-US");
+const pct=(a,b)=>b?Math.round(100*a/b)+"%":"–";
+const NS="http://www.w3.org/2000/svg";
+function el(t,a={},p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function tipFor(box){let t=box.querySelector(".tip");if(!t){t=document.createElement("div");t.className="tip";box.appendChild(t)}return {show(h,ev){t.innerHTML=h;t.style.display="block";const r=box.getBoundingClientRect();let x=ev.clientX-r.left+12,y=ev.clientY-r.top+12;if(x>r.width-270)x=ev.clientX-r.left-270;t.style.left=x+"px";t.style.top=y+"px"},hide(){t.style.display="none"}}}
+const T=D.types;document.querySelectorAll("p").forEach(p=>{if(p.textContent.includes("__LAST__"))p.textContent=p.textContent.replace("__LAST__",new Date(D.last).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))});
+document.getElementById("lede").textContent=`The Mahkamah Konstitusi has published ${fmt(D.total)} decisions between ${D.first.slice(0,4)} and ${D.last.slice(0,4)}. This page counts them: what kind of case, when, how it ended, under which Chief Justice, and which statutes were challenged. It is the starting census for a study of how the Court reasons.`;
+const tiles=[[fmt(D.total),"decisions, "+D.first.slice(0,4)+"–"+D.last.slice(0,4)]].concat(Object.keys(T).map(k=>[fmt(T[k].n),T[k].label]));
+document.getElementById("tiles").innerHTML=tiles.map(([b,l])=>`<div class="tile"><span class="big">${b}</span><span class="lab">${l}</span></div>`).join("");
+
+// per-year stacked bars
+(function(){
+  const box=document.getElementById("year-chart"),btns=document.getElementById("year-btns");
+  const on=new Set(Object.keys(T));
+  document.getElementById("year-legend").innerHTML=Object.keys(T).map(k=>`<span style="--sw:${TYPECOL[k]}">${T[k].label}</span>`).join("");
+  btns.innerHTML=`<button data-k="all" aria-pressed="true">All kinds</button>`+Object.keys(T).map(k=>`<button data-k="${k}" aria-pressed="false">${k}</button>`).join("");
+  btns.onclick=e=>{const k=e.target.dataset.k;if(!k)return;on.clear();if(k==="all")Object.keys(T).forEach(x=>on.add(x));else on.add(k);[...btns.children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));draw()};
+  const tip=tipFor(box);
+  function draw(){
+    box.querySelectorAll("svg").forEach(s=>s.remove());
+    const W=960,H=320,m={l:40,r:8,t:10,b:28},ys=D.years,n=ys.length,bw=(W-m.l-m.r)/n;
+    const tot=ys.map((y,i)=>[...on].reduce((a,k)=>a+D.by_year[k][i],0));
+    const max=Math.ceil(Math.max(...tot)/100)*100;
+    const s=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Decisions per year by kind of case"});box.prepend(s);
+    const g=el("g",{class:"grid"},s);
+    for(let v=0;v<=max;v+=max/4){const y=m.t+(H-m.t-m.b)*(1-v/max);el("line",{x1:m.l,x2:W-m.r,y1:y,y2:y},g);el("text",{x:m.l-6,y:y+4,"text-anchor":"end"},s).textContent=fmt(v)}
+    ys.forEach((yr,i)=>{let acc=0;const x=m.l+i*bw;
+      Object.keys(T).filter(k=>on.has(k)).forEach(k=>{const v=D.by_year[k][i];if(!v)return;const h=(H-m.t-m.b)*v/max;const y=m.t+(H-m.t-m.b)*(1-(acc+v)/max);el("rect",{x:x+1,y,width:bw-2,height:h,fill:TYPECOL[k]},s);acc+=v});
+      if(i%2===0||n<15)el("text",{x:x+bw/2,y:H-8,"text-anchor":"middle"},s).textContent="'"+String(yr).slice(2);
+      const hit=el("rect",{x,y:m.t,width:bw,height:H-m.t-m.b,class:"hit"},s);
+      hit.onmousemove=ev=>tip.show(`<b>${yr}</b>: ${fmt(tot[i])} decisions<br>`+Object.keys(T).filter(k=>on.has(k)).map(k=>`${k}: ${fmt(D.by_year[k][i])}`).join("<br>"),ev);hit.onmouseleave=tip.hide;
+    });
+  }
+  draw();
+})();
+
+// outcomes 100% bars
+(function(){
+  const box=document.getElementById("out-chart"),tip=tipFor(box);
+  document.getElementById("out-legend").innerHTML=D.outcomes.map(o=>`<span style="--sw:${OUTCOL[o]}">${o}</span>`).join("");
+  const ks=Object.keys(T),W=960,rh=44,lw=150,H=ks.length*rh;
+  const s=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Outcomes by kind of case"});box.prepend(s);
+  ks.forEach((k,i)=>{const tot=D.types[k].n;let acc=0;const y=i*rh+6;
+    el("text",{x:0,y:y+20,class:"lbl"},s).textContent=k+" ("+fmt(tot)+")";
+    D.outcomes.forEach(o=>{const v=D.by_out[k][o];if(!v)return;const w=(W-lw)*v/tot;const r=el("rect",{x:lw+acc,y,width:Math.max(w-1,0.5),height:rh-14,fill:OUTCOL[o]},s);
+      if(w>34)el("text",{x:lw+acc+w/2,y:y+20,"text-anchor":"middle",style:"font-size:12px;pointer-events:none;fill:"+(["Granted in whole or part","Rejected","No jurisdiction","Interim ruling"].includes(o)?"#F4F1EA":"#0e0d0c")},s).textContent=pct(v,tot);
+      r.onmousemove=ev=>tip.show(`<b>${k}: ${o}</b><br>${fmt(v)} of ${fmt(tot)} (${pct(v,tot)})`,ev);r.onmouseleave=tip.hide;acc+=w});
+  });
+})();
+
+// PUU grant rate per year
+(function(){
+  const box=document.getElementById("grant-chart"),tip=tipFor(box);
+  const W=960,H=240,m={l:40,r:10,t:10,b:28},ys=D.years,P=D.puu_year_out;
+  const pts=ys.map((y,i)=>{const g=P["Granted in whole or part"][i],d=g+P["Rejected"][i]+P["Not admissible"][i];return {y,g,d,r:d?g/d:null}}).filter(p=>p.d>=5);
+  const s=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Share of PUU cases granted, by year"});box.prepend(s);
+  const x=yr=>m.l+(W-m.l-m.r)*(yr-ys[0])/(ys[ys.length-1]-ys[0]),max=0.5,yv=v=>m.t+(H-m.t-m.b)*(1-v/max);
+  const g=el("g",{class:"grid"},s);[0,.1,.2,.3,.4,.5].forEach(v=>{el("line",{x1:m.l,x2:W-m.r,y1:yv(v),y2:yv(v)},g);el("text",{x:m.l-6,y:yv(v)+4,"text-anchor":"end"},s).textContent=Math.round(v*100)+"%"});
+  ys.forEach((yr,i)=>{if(i%2===0)el("text",{x:x(yr),y:H-8,"text-anchor":"middle"},s).textContent="'"+String(yr).slice(2)});
+  el("path",{d:pts.map((p,i)=>(i?"L":"M")+x(p.y)+","+yv(p.r)).join(""),fill:"none",stroke:"#A63D1A","stroke-width":2.5},s);
+  pts.forEach(p=>{const c=el("circle",{cx:x(p.y),cy:yv(p.r),r:4.5,fill:"#A63D1A",stroke:"#F4F1EA","stroke-width":1.5},s);const h=el("circle",{cx:x(p.y),cy:yv(p.r),r:14,class:"hit"},s);h.onmousemove=ev=>tip.show(`<b>${p.y}</b>: ${fmt(p.g)} of ${fmt(p.d)} PUU cases granted (${pct(p.g,p.d)})`,ev);h.onmouseleave=tip.hide});
+})();
+
+// CJ table
+(function(){
+  const t=document.getElementById("cj-table");const ks=Object.keys(T);
+  const maxg=Math.max(...D.cj.map(c=>c.puu_decided?c.puu_granted/c.puu_decided:0));
+  t.innerHTML=`<thead><tr><th>Chief Justice</th><th>In office</th><th>Decisions</th>${ks.map(k=>`<th>${k}</th>`).join("")}<th>PUU granted</th><th></th></tr></thead><tbody>`+
+  D.cj.map(c=>{const r=c.puu_decided?c.puu_granted/c.puu_decided:0;return `<tr><td>${c.name}</td><td class="num">${c.start.slice(0,4)}–${c.end?c.end.slice(0,4):"now"}</td><td class="num">${fmt(c.total)}</td>${ks.map(k=>`<td class="num">${fmt(c.types[k])}</td>`).join("")}<td class="num">${pct(c.puu_granted,c.puu_decided)}</td><td style="width:120px;text-align:left"><span class="bar" style="width:${Math.round(110*r/maxg)}px"></span></td></tr>`}).join("")+"</tbody>";
+})();
+
+// laws
+(function(){
+  document.getElementById("laws-note").textContent=`The ${D.laws.length} statutes named most often in judicial review petitions. Across all PUU decisions, ${fmt(D.laws_distinct)} different statutes are named. Only the first statute named in each case is counted.`;
+  const box=document.getElementById("laws-chart"),tip=tipFor(box);const L=D.laws,W=960,rh=30,lw=420,H=L.length*rh,max=L[0].n;
+  const s=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Statutes challenged most often"});box.prepend(s);
+  L.forEach((l,i)=>{const y=i*rh;const ttl=l.title.length>48?l.title.slice(0,46)+"…":l.title;
+    el("text",{x:0,y:y+19,class:"lbl"},s).textContent=`${l.law} ${ttl}`;
+    const w=(W-lw-50)*l.n/max;const r=el("rect",{x:lw,y:y+6,width:w,height:rh-12,fill:"#A63D1A"},s);
+    el("text",{x:lw+w+6,y:y+19},s).textContent=fmt(l.n);
+    r.onmousemove=ev=>tip.show(`<b>${l.law}</b> tentang ${l.title}<br>${fmt(l.n)} decisions`,ev);r.onmouseleave=tip.hide});
+})();
+
+// drive coverage
+(function(){
+  const dv=D.drive,sec=document.getElementById("s-drive");
+  if(!dv){sec.remove();return}
+  document.getElementById("drive-lede").textContent=`In December 2026 the Court gave us its full set of decision files. We matched each file against the public list above. ${fmt(dv.matched)} of the ${fmt(D.total)} listed decisions are in the set: practically all of them. The ${dv.missing} not found are mostly short procedural orders (ketetapan) from 2003 and 2010–2016. The set also holds ${fmt(dv.extra)} files the public list does not link to, including ${fmt(dv.extra_english)} English translations.`;
+  const tl=[[fmt(dv.pdf),"PDF files in the set ("+dv.gb+" GB)"],[fmt(dv.matched),"listed decisions found"],[fmt(dv.missing),"listed items not found (mostly procedural orders)"],[fmt(dv.extra_english),"English translations"],[fmt(dv.extra_newer),"decisions newer than the public list"],[fmt(dv.extra_other+dv.extra_interim),"other files: second copies, interim rulings, older versions"]];
+  document.getElementById("drive-tiles").innerHTML=tl.map(([b,l])=>`<div class="tile"><span class="big">${b}</span><span class="lab">${l}</span></div>`).join("");
+  const ks=Object.keys(T);
+  document.getElementById("drive-table").innerHTML=`<thead><tr><th>Kind of case</th><th>Listed</th><th>Found</th><th>Share</th></tr></thead><tbody>`+ks.map(k=>{const p=dv.per_type[k];return `<tr><td>${T[k].label}</td><td class="num">${fmt(p.listed)}</td><td class="num">${fmt(p.have)}</td><td class="num">${(100*p.have/p.listed).toFixed(1)}%</td></tr>`}).join("")+"</tbody>";
+})();
+
+document.getElementById("method").innerHTML=[
+ `The list of decisions was read from mkri.id on ${D.collected}: one row per decision, with its case number, date, kind of case, outcome and the statute or election in dispute. It is published as <a href="https://github.com/pranotoiskandar-collab/imrdata/blob/main/decisions/tables/mk_decisions.csv">mk_decisions.csv</a>.`,
+ `Kinds of case follow the Court's own labels. "Regional election disputes" (PHPKADA) covers governor, regent and mayor elections; "general election disputes" (PHPU) covers legislative and presidential elections. Impeachment opinions and party dissolution cases do not appear in the list.`,
+ `Outcomes group the Court's wording: "granted" is mengabulkan (seluruhnya or sebagian); "rejected" is menolak or ditolak; "not admissible" is tidak dapat diterima; "withdrawn" is ditarik kembali; "lapsed" is gugur; "no jurisdiction" is tidak berwenang; "interim" is putusan sela or provisi. "Not recorded" means the site gives no outcome; most of these are procedural orders (ketetapan).`,
+ `Chief Justice terms: Jimly Asshiddiqie (2003), Mahfud MD (2008), Akil Mochtar (2013), Hamdan Zoelva (2013), Arief Hidayat (2015), Anwar Usman (2018), Suhartoyo (2023 to now).`,
+ `The statute in a judicial review case is taken from the first "Undang-Undang Nomor … Tahun …" in the case summary. Amending statutes are counted separately from the statute they amend.`,
+ `The full set of decision files is held privately for research and is not redistributed here. Files were matched to the list by file name; a decision "not found" may still be in the set under a different name.`
+].map(x=>`<li>${x}</li>`).join("");
+</script>
+</body></html>
