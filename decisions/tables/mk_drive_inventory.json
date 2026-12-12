@@ -1,0 +1,17 @@
+{
+ "checked": "2026-12-12",
+ "note": "Inventory of the full MK decision set (thumbdrive from the Court, held privately on Google Drive). Aggregates only; files are not redistributed.",
+ "files": 5909,
+ "pdf": 5906,
+ "junk": 3,
+ "junk_note": "macOS metadata files (names starting with ._), not decisions",
+ "ext": {"pdf": 5906},
+ "gb": 5.38,
+ "same_name_pairs": 46,
+ "missing_codes": ["2277","1319","716","714","587","45","20","18","16"],
+ "extra": 702,
+ "extra_english": 179,
+ "extra_interim": 13,
+ "extra_newer": 12,
+ "extra_other": 498
+}
